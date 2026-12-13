@@ -1,0 +1,16 @@
+# Exact pins selected for Python 3.10 and the current Python 3.13 kernel.
+numpy==1.26.4; python_version < "3.12"
+numpy==2.1.1; python_version >= "3.12"
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.7.2; python_version < "3.11"
+scikit-learn==1.8.0; python_version >= "3.11"
+xgboost==2.1.4; python_version < "3.12"
+xgboost==3.4.1; python_version >= "3.12"
+optuna==5.0.0
+shap==0.48.0; python_version < "3.12"
+shap==0.54.1; python_version >= "3.12"
+matplotlib==3.10.1
+seaborn==0.13.2
+ipython==8.37.0; python_version < "3.11"
+ipython==9.17.1; python_version >= "3.11"
